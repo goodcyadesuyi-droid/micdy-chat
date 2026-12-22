@@ -1,0 +1,17 @@
+{
+  "name": "MICDY CHAT",
+  "short_name": "MICDY",
+  "description": "Connect beautifully with MICDY CHAT.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090a0d",
+  "theme_color": "#090a0d",
+  "icons": [
+    {
+      "src": "/micdy-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
